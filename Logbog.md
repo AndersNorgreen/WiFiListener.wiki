@@ -6,7 +6,9 @@ Fået ESP'er til at sniffe pakker og aflæse afsenderes MAC Addresser og RSSI
 ## 2025-05-27
 Fået ESP'er til at snakke sammen via ESP Now. 2 Esp'er kan lige nu sende og modtage beskeder fra hinanden og mangler at koordinere hvem der skal være den der sender data til MQTT. Design, alle Esp'er vågner og genere et nummer. Alle Esp'er sender deres nummer til de andre Esp'er, Den med lavest nummer bliver central ESP. Alle Esp'er sender nu data til central ESP.
 
-Der skal lave noget så der sniffes og sendes data. for WiFi modulet skal stå i enten promiscouse mode eller station mode.
+Der skal lave noget så der sniffes og sendes data. for WiFi modulet skal stå i enten promiscous mode eller station mode.
 
+Tilføjet WiFi-funktionalitet og mulighed for at sende topics til en MQTT-server. ESP32 vil tilslutte sig wifi i station-mode, og kan dermede sende og modtaage data.
+Data til MQTT er formateret som et guid og et sæt koordinater.
 
 ## 2025-05-28
