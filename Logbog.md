@@ -20,4 +20,4 @@ Sniffer og EspNow nu på master. man kan sniffe pakker og sende beskeder til and
 En SniffAndSend service gør det her for dig, hvor der bliver sniffet på en eller flere kanaler i et set antal sekunder. 
 Når en besked modtages, bliver det tjekket på størrelsen af beskeden og så behandlet på forskellige måder. Der mangler noget koordinering, så når det modtages en koordningers besked bliver "master/slave" sat og når der bliver modtaget "sniff" beskeder, skal disse samles, der skal laves triangulering og resultatet sendt til mqtt serveren.  
 
-TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 55 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
+TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
