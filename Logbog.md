@@ -14,3 +14,8 @@ Tilføjet WiFi-funktionalitet og mulighed for at sende topics til en MQTT-server
 Data til MQTT er formateret som et guid og et sæt koordinater.
 
 ## 2025-05-28
+
+## 2025-06-02
+Sniffer og EspNow nu på master. man kan sniffe pakker og sende beskeder til andre ESP'er.
+En SniffAndSend service gør det her for dig, hvor der bliver sniffet på en eller flere kanaler i et set antal sekunder. 
+Når en besked modtages, bliver det tjekket på størrelsen af beskeden og så behandlet på forskellige måder. Der mangler noget koordinering, så når det modtages en koordningers besked bliver "master/slave" sat og når der bliver modtaget "sniff" beskeder, skal disse samles, der skal laves triangulering og resultatet sendt til mqtt serveren.  
