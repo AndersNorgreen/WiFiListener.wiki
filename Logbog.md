@@ -1,4 +1,4 @@
-# Logbog for Affe, Søren, Michael og Anders
+# Logbog for Afshin, Søren, Michael og Anders
 
 ## 2025-05-26
 Fået ESP'er til at sniffe pakker og aflæse afsenderes MAC Addresser og RSSI
@@ -22,4 +22,4 @@ Når en besked modtages, bliver det tjekket på størrelsen af beskeden og så b
 
 TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
 
-## 2025-06-02
+## 2025-06-03
