@@ -14,6 +14,9 @@ Tilføjet WiFi-funktionalitet og mulighed for at sende topics til en MQTT-server
 Data til MQTT er formateret som et guid og et sæt koordinater.
 
 ## 2025-05-28
+Gruppen arbejdede videre på opgaven hjemmefra, da underviseren ikke ville være til stede på skolen.
+
+Udover det udleverede materiale, som gruppen kunne læse videre på, var hvert medlem ansvarlig for specifikke dele af opgaven, som de enten kunne påbegynde eller modificere.
 
 ## 2025-06-02
 Sniffer og EspNow nu på master. man kan sniffe pakker og sende beskeder til andre ESP'er.
