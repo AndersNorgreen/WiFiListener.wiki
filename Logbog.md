@@ -28,7 +28,8 @@ Når en besked modtages, bliver det tjekket på størrelsen af beskeden og så b
 
 Lavede en refaktor i triangulering for at gøre koden lettere at læse.
 
-TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
+TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59 
+↑ Dette blev droppet igen, unødvendigt kompleksitet, idet esp'er godt kan modtage og sende beskeder samtidig
 
 ## 2025-06-03
 Næstsidste dag inden deadlinen diskuterede gruppen, hvordan de forskellige funktioner og klasser skulle struktureres i main.cpp under setup()-funktionen.
