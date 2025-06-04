@@ -31,3 +31,6 @@ Lavede en refaktor i triangulering for at gøre koden lettere at læse.
 TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
 
 ## 2025-06-03
+
+
+## 2025-06-04
