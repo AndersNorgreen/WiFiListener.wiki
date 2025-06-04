@@ -18,10 +18,15 @@ Gruppen arbejdede videre på opgaven hjemmefra, da underviseren ikke ville være
 
 Udover det udleverede materiale, som gruppen kunne læse videre på, var hvert medlem ansvarlig for specifikke dele af opgaven, som de enten kunne påbegynde eller modificere.
 
+Vi har fået tilføjet triangulering. Vi endte med at bruge et forslag fra AI der understøtter "n" enheder. For at bekræfte det så spurgte vi
+2 seperate A.I's. Hvorefter vi kørte en række test værdier gennem for at sikre os at resultatet virkede realistisk
+
 ## 2025-06-02
 Sniffer og EspNow nu på master. man kan sniffe pakker og sende beskeder til andre ESP'er.
 En SniffAndSend service gør det her for dig, hvor der bliver sniffet på en eller flere kanaler i et set antal sekunder. 
 Når en besked modtages, bliver det tjekket på størrelsen af beskeden og så behandlet på forskellige måder. Der mangler noget koordinering, så når det modtages en koordningers besked bliver "master/slave" sat og når der bliver modtaget "sniff" beskeder, skal disse samles, der skal laves triangulering og resultatet sendt til mqtt serveren.  
+
+Lavede en refaktor i triangulering for at gøre koden lettere at læse.
 
 TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
 
