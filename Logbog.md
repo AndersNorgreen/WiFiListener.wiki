@@ -36,4 +36,7 @@ Efter noget tid kom gruppen frem til en bestemt opsætning, som der nu arbejdes 
 
 For at de forskellige funktioner kunne kommunikere med hinanden, blev der afsat tid til at modificere dem, så de kan videregive de nødvendige informationer til hinanden. 
 
+Dog stødte gruppen på problemer, da to af projektets klasser benytter den samme ESP callback-funktion: onDataRecv().
+Funktionen initialiseres både i forbindelse med, at ESP'erne skal generere deres ID og sende det ud til de andre enheder (idRoleManager.cpp), samt senere i projektet, når enhederne skal sende RSSI-pakker til den centrale ESP (espNowHandler.cpp).
+
 ## 2025-06-04
