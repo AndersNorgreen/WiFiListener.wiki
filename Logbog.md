@@ -50,3 +50,6 @@ Vores klasser, hver i sær, skulle også laves om til singleton services, så vi
 Tilføjet triangulering til modtagelse af sniffer data i callback funktionen.
 
 Der er blevet tilføjet et diagram og et flowchart af projekten. 
+
+Med stædighed og en halvhjerneblødning, fik vi løst problemerne fra i går. Nu køres der handshake i 30 sekunder, før en master bliver fundet, hvorefter alt data sendes til den. 
+Ved at gennemgå opsætningen og få ryddet op, fik vi løst problemet og ligeledes stabiliteten. Pakker bliver ikke længere tabt. Løsningen var at sætte esp_now og esp_now_wifi og alm wifi op i den rigtige rækkefølge og ryddes op i hvem der registrede peers
