@@ -31,6 +31,9 @@ Lavede en refaktor i triangulering for at gøre koden lettere at læse.
 TODO på EspNow, der skal nok laves noget tids koordination, så alle samler data i 55 sekunder og så sender data i 5 sekunder, fx. sniff 12:00:00 -> 12:00:54 , send 12:00:55 -> 12:00:59
 
 ## 2025-06-03
+Næstsidste dag inden deadlinen diskuterede gruppen, hvordan de forskellige funktioner og klasser skulle struktureres i main.cpp under setup()-funktionen.
+Efter noget tid kom gruppen frem til en bestemt opsætning, som der nu arbejdes videre med.
 
+For at de forskellige funktioner kunne kommunikere med hinanden, blev der afsat tid til at modificere dem, så de kan videregive de nødvendige informationer til hinanden. 
 
 ## 2025-06-04
