@@ -45,3 +45,5 @@ Sammensmeltningen af handshake og sniffer/send voldte, som sagt, en hel del prob
 Vores klasser, hver i sær, skulle også laves om til singleton services, så vi kunne kalde dem fra flere forskellige klasser uden at løbe ind i multiple initialisereinger. Dette var dog en relativ nem opgave.
 
 ## 2025-06-04
+
+Tilføjet triangulering til modtagelse af sniffer data i callback funktionen.
