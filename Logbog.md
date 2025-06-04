@@ -47,3 +47,5 @@ Vores klasser, hver i sær, skulle også laves om til singleton services, så vi
 ## 2025-06-04
 
 Tilføjet triangulering til modtagelse af sniffer data i callback funktionen.
+
+Der er blevet tilføjet en diagram og en flowchart af projekten. 
